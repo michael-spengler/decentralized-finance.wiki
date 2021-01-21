@@ -1,6 +1,7 @@
 **Decentralized Finance (DeFi)**
 
 * [Home](https://github.com/michael-spengler/decentralized-finance/wiki)
+* [Payments](https://github.com/michael-spengler/decentralized-finance/wiki/Payments)
 * [Deposits](https://github.com/michael-spengler/decentralized-finance/wiki/Deposits)
 * [Loans](https://github.com/michael-spengler/decentralized-finance/wiki/Loans)
 * [Asset Exchange](https://github.com/michael-spengler/decentralized-finance/wiki/Asset-Exchange)
