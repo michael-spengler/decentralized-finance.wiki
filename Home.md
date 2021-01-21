@@ -1,7 +1,7 @@
 # Decentralized Finance &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [<img src="https://raw.githubusercontent.com/michael-spengler/decentralized-finance/main/logo-v2.svg" alt="drawing" width="200"/>](https://www.npmjs.com/package/decentralized-finance-defi)
 This package provides distributed ledger based banking features like payments, deposits, loans and automated investment patterns.
 
-Connect your TypeScript based projects with smart contracts on the Ethereum Blockchain by checking the following usage examples.
+Connect your TypeScript based projects with smart contracts on the Ethereum Blockchain.
 
 ## Feature Areas
 * [Payments](https://github.com/michael-spengler/decentralized-finance/wiki/Payments)
