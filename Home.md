@@ -4,6 +4,7 @@ This package provides distributed ledger based banking features like payments, d
 Connect your TypeScript based projects with smart contracts on the Ethereum Blockchain by checking the following usage examples.
 
 ## Feature Areas
+* [Payments](https://github.com/michael-spengler/decentralized-finance/wiki/Payments)
 * [Deposits](https://github.com/michael-spengler/decentralized-finance/wiki/Deposits)
 * [Loans](https://github.com/michael-spengler/decentralized-finance/wiki/Loans)
 * [Asset Exchange](https://github.com/michael-spengler/decentralized-finance/wiki/Asset-Exchange)
